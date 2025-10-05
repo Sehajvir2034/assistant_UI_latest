@@ -1,6 +1,7 @@
 import * as React from "react";
-import { Github, MessagesSquare } from "lucide-react";
+import { Github } from "lucide-react";
 import Link from "next/link";
+import Logo from "./flahy-icon";
 import {
   Sidebar,
   SidebarContent,
@@ -28,8 +29,8 @@ export function ThreadListSidebar({
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <div className="aui-sidebar-header-icon-wrapper flex aspect-square size-8 items-center justify-center rounded-lg bg-sidebar-primary text-sidebar-primary-foreground">
-                    <MessagesSquare className="aui-sidebar-header-icon size-4" />
+                  <div className="aui-sidebar-header-icon-wrapper bg-sidebar-secondary flex aspect-square size-8 items-center justify-center rounded-lg text-sidebar-primary-foreground">
+                    <Logo className="aui-sidebar-header-icon size-6" />
                   </div>
                   <div className="aui-sidebar-header-heading mr-6 flex flex-col gap-0.5 leading-none">
                     <span className="aui-sidebar-header-title font-semibold">
